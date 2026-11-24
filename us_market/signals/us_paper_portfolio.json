@@ -1,7 +1,7 @@
 {
   "initial_capital_usd": 100000.0,
-  "cash_balance_usd": 13.709999999998978,
-  "realized_pnl_usd": 0.0,
+  "cash_balance_usd": 118.18999999999869,
+  "realized_pnl_usd": -1484.8199999999981,
   "open_positions": {
     "CNP": {
       "symbol": "CNP",
@@ -14,19 +14,6 @@
       "cost": 22894.41,
       "date": "2026-11-10",
       "score": 9,
-      "tp1_booked": false
-    },
-    "JPM": {
-      "symbol": "JPM",
-      "verdict": "BUY NOW",
-      "entry": 342.08,
-      "sl": 321.74,
-      "tp1": 382.76,
-      "tp2": 403.1,
-      "shares": 73,
-      "cost": 24971.84,
-      "date": "2026-11-10",
-      "score": 8,
       "tp1_booked": false
     },
     "MET": {
@@ -80,7 +67,31 @@
       "date": "2026-11-18",
       "score": 9,
       "tp1_booked": false
+    },
+    "DHI": {
+      "symbol": "DHI",
+      "verdict": "BUY NOW",
+      "entry": 147.06,
+      "sl": 137.64,
+      "tp1": 165.9,
+      "tp2": 175.32,
+      "shares": 159,
+      "cost": 23382.54,
+      "date": "2026-11-24",
+      "score": 10,
+      "tp1_booked": false
     }
   },
-  "closed_positions": []
+  "closed_positions": [
+    {
+      "Date": "2026-11-24",
+      "Symbol": "JPM",
+      "Action": "CLOSE_STOP_LOSS",
+      "Entry": 342.08,
+      "Exit": 321.74,
+      "Shares": 73,
+      "Realized_PnL_USD": -1484.82,
+      "Notes": "STOP_LOSS"
+    }
+  ]
 }
