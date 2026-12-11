@@ -1,7 +1,7 @@
 {
   "initial_capital_usd": 100000.0,
-  "cash_balance_usd": 118.18999999999869,
-  "realized_pnl_usd": -1484.8199999999981,
+  "cash_balance_usd": 124.44999999999709,
+  "realized_pnl_usd": -2979.32,
   "open_positions": {
     "CNP": {
       "symbol": "CNP",
@@ -14,19 +14,6 @@
       "cost": 22894.41,
       "date": "2026-11-10",
       "score": 9,
-      "tp1_booked": false
-    },
-    "MET": {
-      "symbol": "MET",
-      "verdict": "BUY NOW",
-      "entry": 101.67,
-      "sl": 95.57,
-      "tp1": 113.87,
-      "tp2": 119.97,
-      "shares": 245,
-      "cost": 24909.15,
-      "date": "2026-11-10",
-      "score": 8,
       "tp1_booked": false
     },
     "NDSN": {
@@ -80,6 +67,19 @@
       "date": "2026-11-24",
       "score": 10,
       "tp1_booked": false
+    },
+    "HSY": {
+      "symbol": "HSY",
+      "verdict": "BUY NOW",
+      "entry": 178.69,
+      "sl": 167.34,
+      "tp1": 201.39,
+      "tp2": 212.74,
+      "shares": 131,
+      "cost": 23408.39,
+      "date": "2026-12-11",
+      "score": 10,
+      "tp1_booked": false
     }
   },
   "closed_positions": [
@@ -91,6 +91,16 @@
       "Exit": 321.74,
       "Shares": 73,
       "Realized_PnL_USD": -1484.82,
+      "Notes": "STOP_LOSS"
+    },
+    {
+      "Date": "2026-12-11",
+      "Symbol": "MET",
+      "Action": "CLOSE_STOP_LOSS",
+      "Entry": 101.67,
+      "Exit": 95.57,
+      "Shares": 245,
+      "Realized_PnL_USD": -1494.5,
       "Notes": "STOP_LOSS"
     }
   ]
