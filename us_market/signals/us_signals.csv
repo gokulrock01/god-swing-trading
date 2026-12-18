@@ -1,69 +1,129 @@
 symbol,score,grade,verdict,verdict_why,close,sl,tp1,tp2,rr,atr,rsi,shares,pos_val,risk_amt,risk_pct,confirm_at,f618,f786,wTC,wBC
-EIX,9,A+,BUY NOW,All layers aligned. Enter at open or place limit order near close.,63.33,59.73,70.53,74.13,2.0,1.75,54.5,416,26345.28,1500.0,1.5,,62.39,61.6,61.35,62.81
-MSI,9,A+,NEAR ENTRY,Price is 0.8% from Golden Pocket ($537.85). Set limit buy at $537.85.,542.11,510.21,605.91,637.81,2.0,11.66,45.3,47,25479.17,1500.0,1.5,537.85,537.85,528.26,549.27,552.44
-SOLV,9,A+,BUY NOW,All layers aligned. Enter at open or place limit order near close.,86.51,82.28,94.97,99.2,2.0,2.33,53.5,354,30624.54,1500.0,1.5,,85.61,84.66,84.55,86.36
-RTX,8,A+,NEAR ENTRY,Price is 1.2% from Golden Pocket ($197.29). Set limit buy at $197.29.,199.65,187.5,223.95,236.1,2.0,4.17,40.6,123,24556.95,1500.0,1.5,197.29,197.29,193.9,205.66,204.9
-TSN,8,A+,BUY NOW,All layers aligned. Enter at open or place limit order near close.,63.42,60.42,69.42,72.42,2.0,1.5,57.3,500,31710.0,1500.0,1.5,,62.71,62.03,62.96,63.39
-UHS,8,A+,BUY NOW,All layers aligned. Enter at open or place limit order near close.,180.99,167.07,208.83,222.75,2.0,5.59,53.2,107,19365.93,1500.0,1.5,,180.52,175.83,177.49,176.43
-ARE,7,A,SKIP,Price $39.35 below key EMAs. Macro trend is not bullish.,39.35,36.53,44.99,47.81,2.0,1.74,46.9,354,13929.9,1000.0,1.0,,40.01,38.86,37.96,38.61
-CBOE,7,A,NEAR ENTRY,Price is 2.8% from Golden Pocket ($363.23). Set limit buy at $363.23.,373.74,340.55,440.12,473.31,2.0,10.59,54.0,30,11212.2,1000.0,1.0,363.23,363.23,355.58,376.54,380.68
-CDW,7,A,NEAR ENTRY,Price is 0.2% from Golden Pocket ($169.96). Set limit buy at $169.96.,170.33,154.65,201.69,217.37,2.0,7.25,44.2,63,10730.79,1000.0,1.0,169.96,169.96,164.82,170.88,177.0
-COR,7,A,SKIP,Insufficient confluence.,353.08,331.79,395.66,416.95,2.0,8.23,46.2,46,16241.68,1000.0,1.0,,347.21,342.24,361.07,359.76
-CIEN,7,A,SKIP,Price $245.79 below key EMAs. Macro trend is not bullish.,245.79,206.59,324.19,363.39,2.0,20.56,40.1,25,6144.75,1000.0,1.0,,249.87,235.36,245.46,250.37
-CSCO,7,A,WAIT FOR PULLBACK,"Uptrend intact, but price is 12.9% above Fib pocket. Wait for pullback to $103.17.",118.44,87.36,180.6,211.68,2.0,5.25,71.6,32,3790.08,1000.0,1.0,103.17,103.17,97.37,116.7,114.92
-CMCSA,7,A,SKIP,Insufficient confluence.,25.79,23.81,29.75,31.73,2.0,0.95,49.5,505,13023.95,1000.0,1.0,,25.59,25.02,26.26,26.03
-DPZ,7,A,NEAR ENTRY,Price is 2.4% from Golden Pocket ($351.6). Set limit buy at $351.6.,360.07,336.3,407.61,431.38,2.0,8.07,54.0,42,15122.94,1000.0,1.0,351.6,351.6,346.65,365.73,363.79
-EW,7,A,SKIP,Insufficient confluence.,104.61,100.45,112.93,117.09,2.0,2.39,43.4,240,25106.4,1000.0,1.0,,104.43,103.21,106.18,106.89
-FFIV,7,A,WAIT FOR PULLBACK,"Uptrend intact, but price is 15.0% above Fib pocket. Wait for pullback to $349.05.",410.68,287.32,657.4,780.76,2.0,23.83,71.0,8,3285.44,1000.0,1.0,349.05,349.05,327.14,401.84,407.63
-HCA,7,A,NEAR ENTRY,Price is 0.5% from Golden Pocket ($472.51). Set limit buy at $472.51.,470.28,441.69,527.46,556.05,2.0,12.82,44.3,34,15989.52,1000.0,1.0,472.51,472.51,461.77,477.36,471.03
-REGN,7,A,WAIT FOR PULLBACK,"Uptrend intact, but price is 3.6% above Fib pocket. Wait for pullback to $974.27.",1010.46,902.77,1225.84,1333.53,2.0,27.13,49.0,9,9094.14,1000.0,1.0,974.27,974.27,948.79,1041.55,1042.44
-RMD,7,A,SKIP,Insufficient confluence.,237.38,226.93,258.28,268.73,2.0,6.48,48.9,95,22551.1,1000.0,1.0,,236.79,233.88,236.78,236.07
-TDY,7,A,NEAR ENTRY,Price is 1.6% from Golden Pocket ($631.32). Set limit buy at $631.32.,641.43,588.28,747.73,800.88,2.0,16.7,43.7,18,11545.74,1000.0,1.0,631.32,631.32,616.07,656.83,657.93
-WST,7,A,BUY NOW,"Strong confluence (7+ score, Fib pocket, accumulation). Favorable R:R.",367.68,350.18,402.68,420.18,2.0,11.55,44.0,57,20957.76,1000.0,1.0,,380.26,369.57,366.38,366.12
-AKAM,6,A,WAIT FOR PULLBACK,"Uptrend intact, but price is 13.1% above Fib pocket. Wait for pullback to $94.61.",108.93,79.33,168.13,197.73,2.0,5.54,64.5,33,3594.69,1000.0,1.0,94.61,94.61,89.11,109.74,110.56
-AMT,6,A,WAIT FOR PULLBACK,"Uptrend intact, but price is 4.1% above Fib pocket. Wait for pullback to $183.7.",191.53,176.29,222.01,237.25,2.0,3.83,64.5,65,12449.45,1000.0,1.0,183.7,183.7,181.29,189.06,188.77
-ANET,6,A,WAIT FOR PULLBACK,"Uptrend intact, but price is 8.8% above Fib pocket. Wait for pullback to $173.67.",190.48,149.03,273.38,314.83,2.0,10.96,51.7,24,4571.52,1000.0,1.0,173.67,173.67,165.24,190.76,193.17
-BAX,6,A,NEAR ENTRY,Price is 1.0% from Golden Pocket ($25.89). Set limit buy at $25.89.,25.62,24.42,28.02,29.22,2.0,0.85,44.8,833,21341.46,1000.0,1.0,25.89,25.89,25.43,25.75,26.06
-BIIB,6,A,WAIT FOR PULLBACK,"Uptrend intact, but price is 8.5% above Fib pocket. Wait for pullback to $269.27.",294.4,238.28,406.64,462.76,2.0,10.6,58.9,17,5004.8,1000.0,1.0,269.27,269.27,257.97,301.18,299.88
-CCL,6,A,SKIP,Insufficient confluence.,28.31,25.98,32.97,35.3,2.0,1.03,42.9,429,12144.99,1000.0,1.0,,28.03,27.35,29.42,29.35
-CASY,6,A,WAIT FOR PULLBACK,"Uptrend intact, but price is 7.3% above Fib pocket. Wait for pullback to $708.81.",765.0,661.39,972.22,1075.83,2.0,22.98,81.2,9,6885.0,1000.0,1.0,708.81,708.81,693.01,731.61,714.93
-CHTR,6,A,WAIT FOR PULLBACK,"Uptrend intact, but price is 14.9% above Fib pocket. Wait for pullback to $147.59.",173.47,120.43,279.55,332.59,2.0,8.84,68.0,18,3122.46,1000.0,1.0,147.59,147.59,137.59,172.4,165.68
-CMG,6,A,SKIP,Insufficient confluence.,37.1,34.28,42.74,45.56,2.0,1.61,42.0,354,13133.4,1000.0,1.0,,37.35,36.35,39.83,39.47
-CME,6,A,NEAR ENTRY,Price is 1.4% from Golden Pocket ($308.72). Set limit buy at $308.72.,313.01,297.27,344.49,360.23,2.0,5.01,42.3,63,19719.63,1000.0,1.0,308.72,308.72,304.79,316.01,318.77
-CLX,6,A,NEAR ENTRY,Price is 2.9% from Golden Pocket ($106.96). Set limit buy at $106.96.,110.19,100.1,130.37,140.46,2.0,2.93,46.0,99,10908.81,1000.0,1.0,106.96,106.96,104.59,113.49,113.69
-FIX,6,A,SKIP,Price $1104.16 below key EMAs. Macro trend is not bullish.,1104.16,990.5,1331.48,1445.14,2.0,54.71,43.2,8,8833.28,1000.0,1.0,,1116.88,1073.33,1104.28,1115.91
-STZ,6,A,SKIP,Insufficient confluence.,140.75,134.37,153.51,159.89,2.0,3.67,40.5,156,21957.0,1000.0,1.0,,141.27,139.04,144.22,145.53
-CPRT,6,A,WAIT FOR PULLBACK,"Uptrend intact, but price is 8.7% above Fib pocket. Wait for pullback to $29.88.",32.73,27.11,43.97,49.59,2.0,1.14,67.8,177,5793.21,1000.0,1.0,29.88,29.88,28.91,31.53,30.55
-CCI,6,A,WAIT FOR PULLBACK,"Uptrend intact, but price is 3.6% above Fib pocket. Wait for pullback to $82.8.",85.89,78.31,101.05,108.63,2.0,2.15,60.6,131,11251.59,1000.0,1.0,82.8,82.8,81.29,84.7,85.01
-DLTR,6,A,SKIP,Insufficient confluence.,142.38,133.09,160.96,170.25,2.0,5.42,40.9,107,15234.66,1000.0,1.0,,143.89,140.33,148.44,149.56
-DLR,6,A,SKIP,Price $164.79 below key EMAs. Macro trend is not bullish.,164.79,156.7,180.97,189.06,2.0,5.47,48.1,123,20269.17,1000.0,1.0,,167.15,163.76,162.49,164.63
-FTNT,6,A,WAIT FOR PULLBACK,"Uptrend intact, but price is 15.1% above Fib pocket. Wait for pullback to $145.66.",171.6,115.12,284.56,341.04,2.0,10.75,60.8,17,2917.2,1000.0,1.0,145.66,145.66,134.6,174.28,176.61
-GEN,6,A,SKIP,Insufficient confluence.,30.64,28.33,35.26,37.57,2.0,1.1,42.9,432,13236.48,1000.0,1.0,,30.48,29.78,31.61,32.19
-GD,6,A,SKIP,Insufficient confluence.,363.65,337.24,416.47,442.88,2.0,6.89,39.2,37,13455.05,1000.0,1.0,,356.65,349.63,373.49,376.0
-HWM,6,A,WAIT FOR PULLBACK,"Uptrend intact, but price is 7.4% above Fib pocket. Wait for pullback to $217.66.",235.12,198.91,307.54,343.75,2.0,8.19,60.9,27,6348.24,1000.0,1.0,217.66,217.66,211.22,232.51,229.0
-HUM,6,A,WAIT FOR PULLBACK,"Uptrend intact, but price is 3.8% above Fib pocket. Wait for pullback to $401.37.",417.03,365.09,520.91,572.85,2.0,16.16,48.6,19,7923.57,1000.0,1.0,401.37,401.37,388.97,417.81,423.9
-IBKR,6,A,SKIP,Price $75.14 below key EMAs. Macro trend is not bullish.,75.14,69.0,87.42,93.56,2.0,3.07,41.7,162,12172.68,1000.0,1.0,,74.72,72.88,77.21,77.4
-ICE,6,A,SKIP,Insufficient confluence.,175.47,167.53,191.35,199.29,2.0,3.34,40.5,125,21933.75,1000.0,1.0,,175.22,172.57,180.48,181.36
-LHX,6,A,SKIP,Price $262.19 below key EMAs. Macro trend is not bullish.,262.19,245.27,296.03,312.95,2.0,5.57,43.9,59,15469.21,1000.0,1.0,,257.74,253.48,265.64,265.12
-LH,6,A,SKIP,Insufficient confluence.,374.04,358.81,404.5,419.73,2.0,6.97,43.8,65,24312.6,1000.0,1.0,,372.43,367.97,379.18,381.66
-LITE,6,A,SKIP,Price $585.28 below key EMAs. Macro trend is not bullish.,585.28,408.32,939.2,1116.16,2.0,43.84,55.0,5,2926.4,1000.0,1.0,,508.52,474.1,570.33,561.44
-MCD,6,A,NEAR ENTRY,Price is 2.9% from Golden Pocket ($274.5). Set limit buy at $274.5.,282.71,263.11,321.91,341.51,2.0,5.0,54.3,51,14418.21,1000.0,1.0,274.5,274.5,270.59,283.87,284.04
-MDT,6,A,SKIP,Insufficient confluence.,94.28,88.33,106.18,112.13,2.0,2.62,51.0,168,15839.04,1000.0,1.0,,95.06,92.68,91.7,92.49
-NFLX,6,A,SKIP,Price $58.57 below key EMAs. Macro trend is not bullish.,58.57,55.46,64.79,67.9,2.0,2.21,40.6,321,18800.97,1000.0,1.0,,58.91,57.88,61.38,60.36
-NDAQ,6,A,SKIP,Insufficient confluence.,108.68,100.99,124.06,131.75,2.0,2.67,40.1,130,14128.4,1000.0,1.0,,108.28,105.66,112.41,114.56
-NOC,6,A,SKIP,Insufficient confluence.,558.41,520.57,634.09,671.93,2.0,13.16,41.7,26,14518.66,1000.0,1.0,,553.46,541.89,571.63,577.92
-OKTA,6,A,WAIT FOR PULLBACK,"Uptrend intact, but price is 4.8% above Fib pocket. Wait for pullback to $196.67.",206.54,158.31,303.0,351.23,2.0,16.98,51.0,20,4130.8,1000.0,1.0,196.67,196.67,183.53,200.94,211.82
-PTC,6,A,SKIP,Insufficient confluence.,196.3,194.42,200.06,201.94,2.0,0.68,50.0,531,104235.3,1000.0,1.0,,195.67,195.27,196.33,196.59
-PLD,6,A,SKIP,Price $127.22 below key EMAs. Macro trend is not bullish.,127.22,120.92,139.82,146.12,2.0,2.52,52.6,158,20100.76,1000.0,1.0,,125.35,123.96,125.86,127.01
-DGX,6,A,SKIP,Insufficient confluence.,262.82,250.58,287.3,299.54,2.0,5.14,42.1,81,21288.42,1000.0,1.0,,261.45,257.8,266.16,269.61
-STX,6,A,SKIP,Price $510.69 below key EMAs. Macro trend is not bullish.,510.69,412.86,706.35,804.18,2.0,38.35,44.6,10,5106.9,1000.0,1.0,,501.55,470.98,513.19,520.5
-TSLA,6,A,SKIP,Price $366.18 below key EMAs. Macro trend is not bullish.,366.18,334.12,430.3,462.36,2.0,18.96,43.8,31,11351.58,1000.0,1.0,,376.8,362.2,351.98,357.6
-TKO,6,A,WAIT FOR PULLBACK,"Uptrend intact, but price is 11.9% above Fib pocket. Wait for pullback to $194.57.",220.9,173.55,315.6,362.95,2.0,6.72,80.0,21,4638.9,1000.0,1.0,194.57,194.57,186.8,211.44,206.8
-UDR,6,A,NEAR ENTRY,Price is 2.3% from Golden Pocket ($36.04). Set limit buy at $36.04.,36.9,34.8,41.1,43.2,2.0,0.63,60.4,476,17564.4,1000.0,1.0,36.04,36.04,35.63,36.51,36.77
-VRSN,6,A,NEAR ENTRY,Price is 2.5% from Golden Pocket ($316.14). Set limit buy at $316.14.,324.29,294.83,383.21,412.67,2.0,8.33,49.8,33,10701.57,1000.0,1.0,316.14,316.14,308.6,327.14,331.93
-VMRK,6,A,WAIT FOR PULLBACK,"Uptrend intact, but price is 3.1% above Fib pocket. Wait for pullback to $64.27.",66.31,61.87,75.19,79.63,2.0,1.13,64.7,225,14919.75,1000.0,1.0,64.27,64.27,63.46,66.1,65.97
-WELL,6,A,NEAR ENTRY,Price is 2.1% from Golden Pocket ($246.12). Set limit buy at $246.12.,251.38,236.08,281.98,297.28,2.0,5.02,54.2,65,16339.7,1000.0,1.0,246.12,246.12,242.81,252.18,253.9
-DIS,6,A,WAIT FOR PULLBACK,"Uptrend intact, but price is 5.1% above Fib pocket. Wait for pullback to $123.11.",129.72,114.82,159.52,174.42,2.0,2.61,51.0,67,8691.24,1000.0,1.0,123.11,123.11,120.04,131.94,132.42
-WYNN,6,A,SKIP,Price $81.78 below key EMAs. Macro trend is not bullish.,81.78,78.34,88.66,92.1,2.0,2.58,40.4,290,23716.2,1000.0,1.0,,83.45,81.77,84.52,84.17
-WTW,6,A,SKIP,Insufficient confluence.,335.82,321.72,364.02,378.12,2.0,8.49,33.3,70,23507.4,1000.0,1.0,,339.67,333.65,350.94,352.33
-ZBH,6,A,SKIP,Insufficient confluence.,104.67,99.02,115.97,121.62,2.0,3.0,42.0,176,18421.92,1000.0,1.0,,104.6,102.81,106.99,107.58
+CBOE,9,A+,NEAR ENTRY,Price is 0.3% from Golden Pocket ($363.23). Set limit buy at $363.23.,364.22,340.67,411.32,434.87,2.0,10.34,43.2,63,22945.86,1500.0,1.5,363.23,363.23,355.58,376.54,380.68
+EIX,9,A+,BUY NOW,All layers aligned. Enter at open or place limit order near close.,63.33,59.77,70.45,74.01,2.0,1.65,54.3,421,26661.93,1500.0,1.5,,62.39,61.6,61.35,62.81
+IDXX,9,A+,NEAR ENTRY,Price is 1.5% from Golden Pocket ($696.18). Set limit buy at $696.18.,706.9,664.09,792.52,835.33,2.0,17.26,52.5,35,24741.5,1500.0,1.5,696.18,696.18,685.86,712.11,715.15
+MCD,9,A+,NEAR ENTRY,Price is 1.9% from Golden Pocket ($274.5). Set limit buy at $274.5.,279.68,263.06,312.92,329.54,2.0,5.11,46.6,90,25171.2,1500.0,1.5,274.5,274.5,270.59,283.87,284.04
+SOLV,9,A+,BUY NOW,All layers aligned. Enter at open or place limit order near close.,86.62,82.39,95.08,99.31,2.0,2.13,53.6,354,30663.48,1500.0,1.5,,85.61,84.66,84.55,86.36
+ABBV,8,A+,NEAR ENTRY,Price is 0.5% from Golden Pocket ($286.17). Set limit buy at $286.17.,284.88,272.38,309.88,322.38,2.0,6.8,42.4,119,33900.72,1500.0,1.5,286.17,286.17,281.6,290.9,291.15
+COR,8,A+,SKIP,Insufficient confluence.,349.36,332.02,384.04,401.38,2.0,7.77,40.3,86,30044.96,1500.0,1.5,,347.21,342.24,361.07,359.76
+CLX,8,A+,NEAR ENTRY,Price is 1.6% from Golden Pocket ($106.96). Set limit buy at $106.96.,108.75,100.16,125.93,134.52,2.0,2.83,39.8,174,18922.5,1500.0,1.5,106.96,106.96,104.59,113.49,113.69
+CMCSA,8,A+,SKIP,Insufficient confluence.,25.54,23.84,28.94,30.64,2.0,0.9,45.7,882,22526.28,1500.0,1.5,,25.59,25.02,26.26,26.03
+DD,8,A+,NEAR ENTRY,Price is 0.6% from Golden Pocket ($151.19). Set limit buy at $151.19.,152.11,142.04,172.25,182.32,2.0,4.19,47.5,148,22512.28,1500.0,1.5,151.19,151.19,148.09,155.18,155.97
+ECL,8,A+,NEAR ENTRY,Price is 0.1% from Golden Pocket ($298.47). Set limit buy at $298.47.,298.8,283.99,328.42,343.23,2.0,7.25,41.4,101,30178.8,1500.0,1.5,298.47,298.47,293.7,303.57,306.29
+EXPD,8,A+,NEAR ENTRY,Price is 1.0% from Golden Pocket ($197.34). Set limit buy at $197.34.,199.37,187.51,223.09,234.95,2.0,4.77,48.8,126,25120.62,1500.0,1.5,197.34,197.34,194.06,202.09,203.82
+MNST,8,A+,BUY NOW,All layers aligned. Enter at open or place limit order near close.,43.81,41.18,49.07,51.7,2.0,1.16,52.5,570,24971.7,1500.0,1.5,,43.35,42.65,43.26,44.28
+RMD,8,A+,SKIP,Insufficient confluence.,237.1,227.14,257.02,266.98,2.0,6.05,48.1,150,35565.0,1500.0,1.5,,236.79,233.88,236.78,236.07
+VTR,8,A+,BUY NOW,All layers aligned. Enter at open or place limit order near close.,89.64,84.55,99.82,104.91,2.0,2.15,57.8,294,26354.16,1500.0,1.5,,88.13,87.03,89.14,90.03
+VRSN,8,A+,NEAR ENTRY,Price is 1.4% from Golden Pocket ($319.43). Set limit buy at $319.43.,323.93,300.35,371.09,394.67,2.0,7.93,48.6,63,20407.59,1500.0,1.5,319.43,319.43,312.79,327.14,331.93
+WTW,8,A+,NEAR ENTRY,Price is 0.9% from Golden Pocket ($339.07). Set limit buy at $339.07.,342.2,320.33,385.94,407.81,2.0,9.33,44.2,68,23269.6,1500.0,1.5,339.07,339.07,332.88,350.94,352.33
+MMM,7,A,NEAR ENTRY,Price is 0.7% from Golden Pocket ($182.9). Set limit buy at $182.9.,181.65,173.45,198.05,206.25,2.0,4.55,40.6,121,21979.65,1000.0,1.0,182.9,182.9,179.75,187.38,189.04
+AKAM,7,A,WAIT FOR PULLBACK,"Uptrend intact, but price is 14.3% above Fib pocket. Wait for pullback to $96.34.",112.42,82.29,172.68,202.81,2.0,5.22,71.1,33,3709.86,1000.0,1.0,96.34,96.34,91.31,109.74,110.56
+ARE,7,A,SKIP,Price $38.49 below key EMAs. Macro trend is not bullish.,38.49,36.57,42.33,44.25,2.0,1.65,40.8,520,20014.8,1000.0,1.0,,40.01,38.86,37.96,38.61
+AMT,7,A,WAIT FOR PULLBACK,"Uptrend intact, but price is 5.5% above Fib pocket. Wait for pullback to $185.33.",196.13,176.18,236.03,255.98,2.0,4.07,73.8,50,9806.5,1000.0,1.0,185.33,185.33,182.2,189.06,188.77
+AWK,7,A,SKIP,Insufficient confluence.,153.58,144.13,172.48,181.93,2.0,3.01,43.2,105,16125.9,1000.0,1.0,,151.31,148.81,157.82,157.69
+AME,7,A,NEAR ENTRY,Price is 3.0% from Golden Pocket ($229.51). Set limit buy at $229.51.,236.65,216.47,277.01,297.19,2.0,6.41,57.2,49,11595.85,1000.0,1.0,229.51,229.51,225.18,229.91,231.78
+AMGN,7,A,WAIT FOR PULLBACK,"Uptrend intact, but price is 3.8% above Fib pocket. Wait for pullback to $454.06.",471.95,427.1,561.65,606.5,2.0,11.3,51.2,22,10382.9,1000.0,1.0,454.06,454.06,444.69,474.44,478.68
+ANET,7,A,WAIT FOR PULLBACK,"Uptrend intact, but price is 18.3% above Fib pocket. Wait for pullback to $179.5.",219.67,148.43,362.15,433.39,2.0,12.16,77.5,14,3075.38,1000.0,1.0,179.5,179.5,168.51,190.76,193.17
+ADP,7,A,NEAR ENTRY,Price is 0.1% from Golden Pocket ($306.25). Set limit buy at $306.25.,306.51,290.98,337.57,353.1,2.0,7.06,42.7,64,19616.64,1000.0,1.0,306.25,306.25,301.09,313.51,317.92
+BRK-B,7,A,BUY NOW,"Strong confluence (7+ score, Fib pocket, accumulation). Favorable R:R.",566.62,545.17,609.52,630.97,2.0,8.83,49.2,46,26064.52,1000.0,1.0,,564.21,557.78,565.06,573.74
+CAH,7,A,NEAR ENTRY,Price is 2.0% from Golden Pocket ($269.75). Set limit buy at $269.75.,264.35,257.68,277.69,284.36,2.0,5.21,34.8,149,39388.15,1000.0,1.0,269.75,269.75,265.59,267.77,268.72
+CSCO,7,A,WAIT FOR PULLBACK,"Uptrend intact, but price is 17.1% above Fib pocket. Wait for pullback to $103.8.",125.22,87.37,200.92,238.77,2.0,5.25,80.6,26,3255.72,1000.0,1.0,103.8,103.8,97.73,116.7,114.92
+CRWD,7,A,WAIT FOR PULLBACK,"Uptrend intact, but price is 6.0% above Fib pocket. Wait for pullback to $226.66.",241.1,187.44,348.42,402.08,2.0,14.53,53.4,18,4339.8,1000.0,1.0,226.66,226.66,212.61,237.33,249.18
+CCI,7,A,WAIT FOR PULLBACK,"Uptrend intact, but price is 5.9% above Fib pocket. Wait for pullback to $82.91.",88.11,78.25,107.83,117.69,2.0,2.26,70.7,101,8899.11,1000.0,1.0,82.91,82.91,81.36,84.7,85.01
+DG,7,A,WAIT FOR PULLBACK,"Uptrend intact, but price is 5.6% above Fib pocket. Wait for pullback to $132.55.",140.44,124.5,172.32,188.26,2.0,4.42,63.1,62,8707.28,1000.0,1.0,132.55,132.55,129.98,137.6,136.29
+DLTR,7,A,NEAR ENTRY,Price is 2.4% from Golden Pocket ($143.89). Set limit buy at $143.89.,147.5,133.02,176.46,190.94,2.0,5.56,53.5,69,10177.5,1000.0,1.0,143.89,143.89,140.33,148.44,149.56
+ECHO,7,A,WAIT FOR PULLBACK,"Uptrend intact, but price is 12.0% above Fib pocket. Wait for pullback to $87.94.",99.9,77.54,144.62,166.98,2.0,4.12,70.8,44,4395.6,1000.0,1.0,87.94,87.94,84.27,94.04,93.83
+EW,7,A,SKIP,Insufficient confluence.,106.3,100.51,117.88,123.67,2.0,2.29,55.1,172,18283.6,1000.0,1.0,,104.43,103.21,106.18,106.89
+EMR,7,A,BUY NOW,"Strong confluence (7+ score, Fib pocket, accumulation). Favorable R:R.",159.3,147.51,182.88,194.67,2.0,5.05,51.6,84,13381.2,1000.0,1.0,,158.54,154.8,155.93,159.04
+FFIV,7,A,WAIT FOR PULLBACK,"Uptrend intact, but price is 19.0% above Fib pocket. Wait for pullback to $357.95.",441.85,290.29,744.97,896.53,2.0,23.78,79.7,6,2651.1,1000.0,1.0,357.95,357.95,333.42,401.84,407.63
+FTNT,7,A,WAIT FOR PULLBACK,"Uptrend intact, but price is 17.7% above Fib pocket. Wait for pullback to $147.79.",179.48,119.02,300.4,360.86,2.0,9.86,67.8,16,2871.68,1000.0,1.0,147.79,147.79,137.31,174.28,176.61
+GS,7,A,SKIP,Price $814.51 below key EMAs. Macro trend is not bullish.,814.51,756.25,931.03,989.29,2.0,23.88,53.7,17,13846.67,1000.0,1.0,,813.29,793.45,796.79,805.3
+HSIC,7,A,NEAR ENTRY,Price is 1.5% from Golden Pocket ($85.5). Set limit buy at $85.5.,84.25,81.8,89.15,91.6,2.0,2.05,43.6,408,34374.0,1000.0,1.0,85.5,85.5,84.32,86.44,85.94
+HUM,7,A,WAIT FOR PULLBACK,"Uptrend intact, but price is 7.0% above Fib pocket. Wait for pullback to $399.2.",429.11,363.94,559.45,624.62,2.0,18.46,59.9,15,6436.65,1000.0,1.0,399.2,399.2,387.75,417.81,423.9
+DOC,7,A,SKIP,Insufficient confluence.,19.92,18.77,22.22,23.37,2.0,0.47,45.0,869,17310.48,1000.0,1.0,,19.78,19.44,20.12,20.28
+IR,7,A,NEAR ENTRY,Price is 0.3% from Golden Pocket ($82.45). Set limit buy at $82.45.,82.73,76.65,94.89,100.97,2.0,2.71,42.5,164,13567.72,1000.0,1.0,82.45,82.45,80.5,85.45,86.23
+LH,7,A,BUY NOW,"Strong confluence (7+ score, Fib pocket, accumulation). Favorable R:R.",381.89,361.94,421.79,441.74,2.0,7.36,60.2,50,19094.5,1000.0,1.0,,374.48,370.58,379.18,381.66
+KR,7,A,NEAR ENTRY,Price is 0.4% from Golden Pocket ($67.67). Set limit buy at $67.67.,67.38,63.84,74.46,78.0,2.0,1.94,46.4,282,19001.16,1000.0,1.0,67.67,67.67,66.41,67.71,69.28
+MDT,7,A,BUY NOW,"Strong confluence (7+ score, Fib pocket, accumulation). Favorable R:R.",93.39,88.45,103.27,108.21,2.0,2.38,45.6,202,18864.78,1000.0,1.0,,94.59,92.42,91.7,92.49
+MA,7,A,NEAR ENTRY,Price is 0.1% from Golden Pocket ($646.29). Set limit buy at $646.29.,645.77,617.82,701.67,729.62,2.0,12.59,37.4,35,22601.95,1000.0,1.0,646.29,646.29,636.53,664.01,669.36
+MPWR,7,A,WAIT FOR PULLBACK,"Uptrend intact, but price is 17.7% above Fib pocket. Wait for pullback to $1267.39.",1539.97,1047.21,2525.49,3018.25,2.0,98.03,68.5,2,3079.94,1000.0,1.0,1267.39,1267.39,1192.12,1349.79,1326.97
+MSI,7,A,NEAR ENTRY,Price is 2.7% from Golden Pocket ($537.85). Set limit buy at $537.85.,552.97,509.86,639.19,682.3,2.0,12.36,58.8,23,12718.31,1000.0,1.0,537.85,537.85,528.26,549.27,552.44
+NCLH,7,A,WAIT FOR PULLBACK,"Uptrend intact, but price is 4.9% above Fib pocket. Wait for pullback to $17.34.",18.24,15.57,23.58,26.25,2.0,0.74,50.3,374,6821.76,1000.0,1.0,17.34,17.34,16.72,18.99,18.78
+PLTR,7,A,WAIT FOR PULLBACK,"Uptrend intact, but price is 16.4% above Fib pocket. Wait for pullback to $162.78.",194.8,137.92,308.56,365.44,2.0,8.72,71.3,17,3311.6,1000.0,1.0,162.78,162.78,153.76,180.78,182.67
+PG,7,A,NEAR ENTRY,Price is 0.4% from Golden Pocket ($171.23). Set limit buy at $171.23.,171.9,165.54,184.62,190.98,2.0,2.7,41.2,157,26988.3,1000.0,1.0,171.23,171.23,169.32,173.85,175.43
+PGR,7,A,BUY NOW,"Strong confluence (7+ score, Fib pocket, accumulation). Favorable R:R.",225.81,215.91,245.61,255.51,2.0,4.92,47.6,101,22806.81,1000.0,1.0,,226.74,223.06,225.13,228.94
+PTC,7,A,SKIP,Insufficient confluence.,196.69,194.44,201.19,203.44,2.0,0.65,58.4,444,87330.36,1000.0,1.0,,195.67,195.27,196.33,196.59
+SBAC,7,A,WAIT FOR PULLBACK,"Uptrend intact, but price is 4.9% above Fib pocket. Wait for pullback to $174.99.",184.0,165.65,220.7,239.05,2.0,5.19,59.7,54,9936.0,1000.0,1.0,174.99,174.99,172.02,180.94,182.23
+TXN,7,A,WAIT FOR PULLBACK,"Uptrend intact, but price is 8.5% above Fib pocket. Wait for pullback to $266.27.",290.88,237.8,397.04,450.12,2.0,14.02,59.3,18,5235.84,1000.0,1.0,266.27,266.27,256.83,276.22,276.96
+TSCO,7,A,SKIP,Price $35.7 below key EMAs. Macro trend is not bullish.,35.7,32.96,41.18,43.92,2.0,1.34,48.6,364,12994.8,1000.0,1.0,,36.27,35.11,35.47,35.58
+TSN,7,A,SKIP,Insufficient confluence.,62.32,60.44,66.08,67.96,2.0,1.46,44.0,531,33091.92,1000.0,1.0,,62.71,62.03,62.96,63.39
+UDR,7,A,WAIT FOR PULLBACK,"Uptrend intact, but price is 3.1% above Fib pocket. Wait for pullback to $36.04.",37.2,34.81,41.98,44.37,2.0,0.61,66.5,418,15549.6,1000.0,1.0,36.04,36.04,35.63,36.51,36.77
+UPS,7,A,NEAR ENTRY,Price is 2.3% from Golden Pocket ($111.64). Set limit buy at $111.64.,109.16,104.29,118.9,123.77,2.0,2.76,41.3,205,22377.8,1000.0,1.0,111.64,111.64,109.01,111.12,114.11
+VLTO,7,A,NEAR ENTRY,Price is 1.0% from Golden Pocket ($116.31). Set limit buy at $116.31.,115.14,111.62,122.18,125.7,2.0,2.34,40.7,284,32699.76,1000.0,1.0,116.31,116.31,114.76,116.49,118.24
+VRSK,7,A,SKIP,Insufficient confluence.,204.88,190.26,234.12,248.74,2.0,5.9,46.0,68,13931.84,1000.0,1.0,,201.67,197.95,209.47,207.29
+VRTX,7,A,SKIP,Insufficient confluence.,528.35,495.09,594.87,628.13,2.0,15.62,48.6,30,15850.5,1000.0,1.0,,529.2,517.63,525.84,534.76
+V,7,A,SKIP,Insufficient confluence.,423.64,396.6,477.72,504.76,2.0,8.28,46.2,36,15251.04,1000.0,1.0,,416.31,409.46,430.81,433.64
+VTRS,7,A,BUY NOW,"Strong confluence (7+ score, Fib pocket, accumulation). Favorable R:R.",19.6,18.27,22.26,23.59,2.0,0.63,48.9,751,14719.6,1000.0,1.0,,19.38,19.03,19.44,19.92
+VMC,7,A,SKIP,Insufficient confluence.,277.35,266.19,299.67,310.83,2.0,8.41,42.4,89,24684.15,1000.0,1.0,,279.94,275.74,286.95,284.64
+WELL,7,A,WAIT FOR PULLBACK,"Uptrend intact, but price is 3.3% above Fib pocket. Wait for pullback to $246.12.",254.45,235.95,291.45,309.95,2.0,5.28,62.9,54,13740.3,1000.0,1.0,246.12,246.12,242.81,252.18,253.9
+WST,7,A,BUY NOW,"Strong confluence (7+ score, Fib pocket, accumulation). Favorable R:R.",374.91,349.63,425.47,450.75,2.0,12.65,53.1,39,14621.49,1000.0,1.0,,375.48,366.89,366.38,366.12
+WMB,7,A,WAIT FOR PULLBACK,"Uptrend intact, but price is 3.8% above Fib pocket. Wait for pullback to $67.67.",70.37,62.59,85.93,93.71,2.0,1.96,53.9,128,9007.36,1000.0,1.0,67.67,67.67,65.86,69.42,70.98
+AMD,6,A,WAIT FOR PULLBACK,"Uptrend intact, but price is 13.1% above Fib pocket. Wait for pullback to $440.92.",507.18,352.06,817.42,972.54,2.0,36.67,67.6,6,3043.08,1000.0,1.0,440.92,440.92,409.91,421.72,424.6
+ABNB,6,A,WAIT FOR PULLBACK,"Uptrend intact, but price is 3.7% above Fib pocket. Wait for pullback to $175.76.",182.45,163.17,221.01,240.29,2.0,5.67,48.9,51,9304.95,1000.0,1.0,175.76,175.76,171.47,188.49,186.24
+AMZN,6,A,WAIT FOR PULLBACK,"Uptrend intact, but price is 3.4% above Fib pocket. Wait for pullback to $250.49.",259.43,231.98,314.33,341.78,2.0,7.97,58.5,36,9339.48,1000.0,1.0,250.49,250.49,244.1,253.38,255.38
+AEP,6,A,SKIP,Price $123.54 below key EMAs. Macro trend is not bullish.,123.54,119.3,132.02,136.26,2.0,2.64,44.3,235,29031.9,1000.0,1.0,,124.8,122.96,122.65,125.61
+BAC,6,A,SKIP,Price $46.11 below key EMAs. Macro trend is not bullish.,46.11,42.96,52.41,55.56,2.0,1.18,49.6,317,14616.87,1000.0,1.0,,45.65,44.72,45.57,46.06
+BDX,6,A,SKIP,Insufficient confluence.,207.3,197.93,226.04,235.41,2.0,5.14,42.5,106,21973.8,1000.0,1.0,,208.58,205.03,210.44,211.85
+BIIB,6,A,WAIT FOR PULLBACK,"Uptrend intact, but price is 9.2% above Fib pocket. Wait for pullback to $269.27.",296.52,238.16,413.24,471.6,2.0,10.84,59.4,17,5040.84,1000.0,1.0,269.27,269.27,257.97,301.18,299.88
+BKNG,6,A,SKIP,Price $148.21 below key EMAs. Macro trend is not bullish.,148.21,140.38,163.87,171.7,2.0,5.54,45.0,127,18822.67,1000.0,1.0,,149.18,146.53,154.77,153.38
+AVGO,6,A,WAIT FOR PULLBACK,"Uptrend intact, but price is 17.6% above Fib pocket. Wait for pullback to $320.65.",389.05,267.97,631.21,752.29,2.0,20.05,79.2,8,3112.4,1000.0,1.0,320.65,320.65,301.89,342.86,326.99
+CBRE,6,A,SKIP,Price $134.5 below key EMAs. Macro trend is not bullish.,134.5,124.11,155.28,165.67,2.0,4.23,51.3,96,12912.0,1000.0,1.0,,132.0,129.46,135.57,136.67
+CCL,6,A,WAIT FOR PULLBACK,"Uptrend intact, but price is 4.5% above Fib pocket. Wait for pullback to $28.03.",29.34,26.0,36.02,39.36,2.0,0.97,55.9,299,8772.66,1000.0,1.0,28.03,28.03,27.35,29.42,29.35
+CDW,6,A,WAIT FOR PULLBACK,"Uptrend intact, but price is 5.7% above Fib pocket. Wait for pullback to $169.96.",180.3,154.63,231.64,257.31,2.0,7.29,61.0,38,6851.4,1000.0,1.0,169.96,169.96,164.82,170.88,177.0
+CASY,6,A,WAIT FOR PULLBACK,"Uptrend intact, but price is 5.9% above Fib pocket. Wait for pullback to $708.81.",752.97,661.75,935.41,1026.63,2.0,22.25,65.7,10,7529.7,1000.0,1.0,708.81,708.81,693.01,731.61,714.93
+CHTR,6,A,WAIT FOR PULLBACK,"Uptrend intact, but price is 14.8% above Fib pocket. Wait for pullback to $147.59.",173.14,120.72,277.98,330.4,2.0,8.26,66.5,19,3289.66,1000.0,1.0,147.59,147.59,137.59,172.4,165.68
+CTAS,6,A,NEAR ENTRY,Price is 2.5% from Golden Pocket ($219.68). Set limit buy at $219.68.,225.39,211.17,253.83,268.05,2.0,5.4,59.0,70,15777.3,1000.0,1.0,219.68,219.68,217.12,222.82,222.27
+CPRT,6,A,WAIT FOR PULLBACK,"Uptrend intact, but price is 8.3% above Fib pocket. Wait for pullback to $29.88.",32.57,27.14,43.43,48.86,2.0,1.08,64.1,184,5992.88,1000.0,1.0,29.88,29.88,28.91,31.53,30.55
+DRI,6,A,NEAR ENTRY,Price is 0.1% from Golden Pocket ($231.79). Set limit buy at $231.79.,231.51,219.53,255.47,267.45,2.0,5.93,43.5,83,19215.33,1000.0,1.0,231.79,231.79,227.7,234.01,238.21
+DHR,6,A,WAIT FOR PULLBACK,"Uptrend intact, but price is 3.3% above Fib pocket. Wait for pullback to $226.4.",234.16,217.04,268.4,285.52,2.0,5.77,62.7,58,13581.28,1000.0,1.0,226.4,226.4,223.55,224.5,228.78
+DPZ,6,A,NEAR ENTRY,Price is 2.7% from Golden Pocket ($351.6). Set limit buy at $351.6.,361.44,335.93,412.46,437.97,2.0,8.82,56.1,39,14096.16,1000.0,1.0,351.6,351.6,346.65,365.73,363.79
+EQIX,6,A,WAIT FOR PULLBACK,"Uptrend intact, but price is 5.3% above Fib pocket. Wait for pullback to $993.9.",1049.55,935.51,1277.63,1391.67,2.0,30.59,67.3,8,8396.4,1000.0,1.0,993.9,993.9,974.95,990.34,999.41
+ESS,6,A,SKIP,Insufficient confluence.,270.56,264.7,282.28,288.14,2.0,4.55,43.5,170,45995.2,1000.0,1.0,,272.65,270.15,269.88,272.73
+FTV,6,A,NEAR ENTRY,Price is 1.1% from Golden Pocket ($64.33). Set limit buy at $64.33.,63.63,60.76,69.37,72.24,2.0,1.52,41.1,348,22143.24,1000.0,1.0,64.33,64.33,63.1,64.62,66.03
+GNRC,6,A,WAIT FOR PULLBACK,"Uptrend intact, but price is 8.9% above Fib pocket. Wait for pullback to $207.32.",227.57,182.85,317.01,361.73,2.0,11.02,64.3,22,5006.54,1000.0,1.0,207.32,207.32,198.98,207.74,212.09
+GEN,6,A,SKIP,Insufficient confluence.,30.85,28.34,35.87,38.38,2.0,1.08,47.4,398,12278.3,1000.0,1.0,,30.48,29.78,31.61,32.19
+HWM,6,A,WAIT FOR PULLBACK,"Uptrend intact, but price is 9.6% above Fib pocket. Wait for pullback to $217.85.",240.92,199.13,324.5,366.29,2.0,7.74,67.4,23,5541.16,1000.0,1.0,217.85,217.85,211.32,232.51,229.0
+HUBB,6,A,SKIP,Price $428.01 below key EMAs. Macro trend is not bullish.,428.01,393.35,497.33,531.99,2.0,13.58,49.4,28,11984.28,1000.0,1.0,,421.78,412.26,429.93,430.9
+JBL,6,A,WAIT FOR PULLBACK,"Uptrend intact, but price is 18.6% above Fib pocket. Wait for pullback to $250.73.",308.0,204.51,514.98,618.47,2.0,17.42,82.7,9,2772.0,1000.0,1.0,250.73,250.73,234.23,233.54,234.6
+KEYS,6,A,WAIT FOR PULLBACK,"Uptrend intact, but price is 13.8% above Fib pocket. Wait for pullback to $284.85.",330.58,248.62,494.5,576.46,2.0,13.23,74.7,12,3966.96,1000.0,1.0,284.85,284.85,271.83,294.11,290.64
+ISRG,6,A,SKIP,Price $410.22 below key EMAs. Macro trend is not bullish.,410.22,387.86,454.94,477.3,2.0,13.22,47.1,44,18049.68,1000.0,1.0,,410.37,403.37,405.19,410.23
+KMI,6,A,SKIP,Insufficient confluence.,31.79,29.76,35.85,37.88,2.0,0.73,49.8,492,15640.68,1000.0,1.0,,31.53,30.91,31.45,32.29
+LYV,6,A,WAIT FOR PULLBACK,"Uptrend intact, but price is 2.7% above Fib pocket. Wait for pullback to $183.02.",188.12,171.83,220.7,236.99,2.0,4.4,41.4,61,11475.32,1000.0,1.0,183.02,183.02,179.07,195.21,193.78
+MGM,6,A,SKIP,Price $34.1 below key EMAs. Macro trend is not bullish.,34.1,31.67,38.96,41.39,2.0,1.06,62.1,411,14015.1,1000.0,1.0,,33.46,32.91,33.24,33.2
+MCK,6,A,SKIP,Insufficient confluence.,1030.89,1002.54,1087.59,1115.94,2.0,21.21,29.5,35,36081.15,1000.0,1.0,,1044.44,1030.68,1073.9,1079.7
+META,6,A,WAIT FOR PULLBACK,"Uptrend intact, but price is 12.3% above Fib pocket. Wait for pullback to $617.11.",703.8,544.36,1022.68,1182.12,2.0,27.79,70.8,6,4222.8,1000.0,1.0,617.11,617.11,591.22,678.59,662.15
+NDAQ,6,A,NEAR ENTRY,Price is 2.0% from Golden Pocket ($108.28). Set limit buy at $108.28.,110.45,101.02,129.31,138.74,2.0,2.6,50.3,106,11707.7,1000.0,1.0,108.28,108.28,105.66,112.41,114.56
+NKE,6,A,SKIP,Price $34.01 below key EMAs. Macro trend is not bullish.,34.01,31.99,38.05,40.07,2.0,1.05,42.7,495,16834.95,1000.0,1.0,,34.23,33.48,34.33,34.66
+NVDA,6,A,SKIP,Price $137.77 below key EMAs. Macro trend is not bullish.,137.77,113.8,185.71,209.68,2.0,8.9,53.3,41,5648.57,1000.0,1.0,,138.49,129.59,128.06,129.13
+NUE,6,A,NEAR ENTRY,Price is 1.0% from Golden Pocket ($251.1). Set limit buy at $251.1.,253.73,232.32,296.55,317.96,2.0,8.87,50.4,46,11671.58,1000.0,1.0,251.1,251.1,244.79,254.72,261.34
+OKTA,6,A,NEAR ENTRY,Price is 2.4% from Golden Pocket ($207.65). Set limit buy at $207.65.,212.77,177.15,284.01,319.63,2.0,14.84,56.0,28,5957.56,1000.0,1.0,207.65,207.65,197.5,200.94,211.82
+PANW,6,A,WAIT FOR PULLBACK,"Uptrend intact, but price is 15.8% above Fib pocket. Wait for pullback to $392.24.",465.99,325.03,747.91,888.87,2.0,24.4,69.3,7,3261.93,1000.0,1.0,392.24,392.24,368.05,445.5,456.87
+OKE,6,A,SKIP,Insufficient confluence.,88.55,81.28,103.09,110.36,2.0,2.5,48.8,137,12131.35,1000.0,1.0,,87.12,85.1,88.43,90.81
+PEG,6,A,SKIP,Price $72.73 below key EMAs. Macro trend is not bullish.,72.73,70.06,78.07,80.74,2.0,1.41,43.0,374,27201.02,1000.0,1.0,,73.01,72.02,72.61,73.99
+O,6,A,NEAR ENTRY,Price is 0.3% from Golden Pocket ($58.45). Set limit buy at $58.45.,58.62,56.52,62.82,64.92,2.0,0.9,46.4,476,27903.12,1000.0,1.0,58.45,58.45,57.8,59.08,59.65
+PSA,6,A,NEAR ENTRY,Price is 0.2% from Golden Pocket ($322.78). Set limit buy at $322.78.,323.3,309.9,350.1,363.5,2.0,6.4,41.2,74,23924.2,1000.0,1.0,322.78,322.78,318.53,329.26,332.78
+REGN,6,A,WAIT FOR PULLBACK,"Uptrend intact, but price is 4.8% above Fib pocket. Wait for pullback to $974.27.",1023.72,902.97,1265.22,1385.97,2.0,26.72,55.3,8,8189.76,1000.0,1.0,974.27,974.27,948.79,1041.55,1042.44
+SPGI,6,A,SKIP,Insufficient confluence.,453.98,426.96,508.02,535.04,2.0,11.4,46.3,37,16797.26,1000.0,1.0,,451.2,443.05,463.2,469.82
+SWKS,6,A,SKIP,Insufficient confluence.,78.69,71.48,93.11,100.32,2.0,3.83,49.2,138,10859.22,1000.0,1.0,,79.23,76.66,78.24,78.3
+SPG,6,A,SKIP,Insufficient confluence.,221.94,213.8,238.22,246.36,2.0,4.46,39.0,122,27076.68,1000.0,1.0,,222.91,219.89,228.19,229.02
+SNPS,6,A,WAIT FOR PULLBACK,"Uptrend intact, but price is 11.1% above Fib pocket. Wait for pullback to $421.66.",474.32,378.07,666.82,763.07,2.0,21.25,67.9,10,4743.2,1000.0,1.0,421.66,421.66,407.16,433.19,429.56
+TDY,6,A,WAIT FOR PULLBACK,"Uptrend intact, but price is 4.1% above Fib pocket. Wait for pullback to $631.32.",658.51,588.55,798.43,868.39,2.0,16.16,55.6,14,9219.14,1000.0,1.0,631.32,631.32,616.07,656.83,657.93
+TSLA,6,A,SKIP,Price $376.03 below key EMAs. Macro trend is not bullish.,376.03,334.58,458.93,500.38,2.0,18.04,52.4,24,9024.72,1000.0,1.0,,376.8,362.2,351.98,357.6
+TMO,6,A,WAIT FOR PULLBACK,"Uptrend intact, but price is 4.9% above Fib pocket. Wait for pullback to $676.83.",712.05,641.42,853.31,923.94,2.0,20.97,63.0,14,9968.7,1000.0,1.0,676.83,676.83,665.87,677.6,691.06
+TKO,6,A,WAIT FOR PULLBACK,"Uptrend intact, but price is 7.5% above Fib pocket. Wait for pullback to $194.8.",210.54,173.28,285.06,322.32,2.0,7.25,51.9,26,5474.04,1000.0,1.0,194.8,194.8,186.93,211.44,206.8
+UHS,6,A,NEAR ENTRY,Price is 2.0% from Golden Pocket ($178.82). Set limit buy at $178.82.,182.51,167.31,212.91,228.11,2.0,5.1,56.7,65,11863.15,1000.0,1.0,178.82,178.82,174.88,177.49,176.43
+VZ,6,A,WAIT FOR PULLBACK,"Uptrend intact, but price is 3.5% above Fib pocket. Wait for pullback to $46.79.",48.47,44.57,56.27,60.17,2.0,1.02,59.5,256,12408.32,1000.0,1.0,46.79,46.79,46.04,48.15,48.6
+VMRK,6,A,NEAR ENTRY,Price is 3.0% from Golden Pocket ($64.27). Set limit buy at $64.27.,66.26,61.87,75.04,79.43,2.0,1.14,61.7,227,15041.02,1000.0,1.0,64.27,64.27,63.46,66.1,65.97
+WDC,6,A,WAIT FOR PULLBACK,"Uptrend intact, but price is 21.7% above Fib pocket. Wait for pullback to $297.7.",380.03,231.73,676.63,824.93,2.0,25.82,75.7,6,2280.18,1000.0,1.0,297.7,297.7,274.37,304.38,305.35
+WYNN,6,A,SKIP,Price $82.15 below key EMAs. Macro trend is not bullish.,82.15,77.62,91.21,95.74,2.0,2.76,46.8,220,18073.0,1000.0,1.0,,83.06,81.27,84.52,84.17
+YUM,6,A,SKIP,Insufficient confluence.,163.93,155.02,181.75,190.66,2.0,3.07,38.3,112,18360.16,1000.0,1.0,,162.32,159.78,168.93,168.53

@@ -1,7 +1,7 @@
 {
   "initial_capital_usd": 100000.0,
-  "cash_balance_usd": 7309.009999999997,
-  "realized_pnl_usd": -4477.100000000002,
+  "cash_balance_usd": 2568.6199999999953,
+  "realized_pnl_usd": -5963.950000000002,
   "open_positions": {
     "CNP": {
       "symbol": "CNP",
@@ -55,19 +55,6 @@
       "score": 9,
       "tp1_booked": false
     },
-    "HSY": {
-      "symbol": "HSY",
-      "verdict": "BUY NOW",
-      "entry": 178.69,
-      "sl": 167.34,
-      "tp1": 201.39,
-      "tp2": 212.74,
-      "shares": 131,
-      "cost": 23408.39,
-      "date": "2026-12-11",
-      "score": 10,
-      "tp1_booked": false
-    },
     "HCA": {
       "symbol": "HCA",
       "verdict": "BUY NOW",
@@ -79,6 +66,19 @@
       "cost": 14700.2,
       "date": "2026-12-15",
       "score": 7,
+      "tp1_booked": false
+    },
+    "EIX": {
+      "symbol": "EIX",
+      "verdict": "BUY NOW",
+      "entry": 63.33,
+      "sl": 59.77,
+      "tp1": 70.45,
+      "tp2": 74.01,
+      "shares": 421,
+      "cost": 26661.93,
+      "date": "2026-12-18",
+      "score": 9,
       "tp1_booked": false
     }
   },
@@ -111,6 +111,16 @@
       "Exit": 137.64,
       "Shares": 159,
       "Realized_PnL_USD": -1497.78,
+      "Notes": "STOP_LOSS"
+    },
+    {
+      "Date": "2026-12-18",
+      "Symbol": "HSY",
+      "Action": "CLOSE_STOP_LOSS",
+      "Entry": 178.69,
+      "Exit": 167.34,
+      "Shares": 131,
+      "Realized_PnL_USD": -1486.85,
       "Notes": "STOP_LOSS"
     }
   ]
